@@ -1,15 +1,15 @@
 {
   "ticker": "SPY",
-  "as_of": "2026-11-24",
-  "price": 722.29,
+  "as_of": "2026-12-01",
+  "price": 732.92,
   "halt": false,
   "halt_reasons": [],
   "fills_blocked": false,
   "guardrails": {
     "hy_oas": {
       "available": true,
-      "latest_pct": 3.76,
-      "21d_change_pct": 0.36,
+      "latest_pct": 3.68,
+      "21d_change_pct": 0.42,
       "level_threshold_pct": 8.0,
       "jump_threshold_pct": 1.5,
       "blowout": false
@@ -31,14 +31,9 @@
     "reason": "ok"
   },
   "tranche2": {
-    "trailing_high_20d": 772.31,
-    "drawdown_from_high_pct": -6.48,
-    "eligible_rungs": [
-      {
-        "drawdown_pct": -0.05,
-        "deploy_pct": 0.1
-      }
-    ],
+    "trailing_high_20d": 766.81,
+    "drawdown_from_high_pct": -4.42,
+    "eligible_rungs": [],
     "all_rungs": [
       {
         "drawdown_pct": -0.05,
@@ -65,7 +60,7 @@
     "regime": {
       "vix": "elevated",
       "credit": "widening",
-      "spy_trend": "below",
+      "spy_trend": "above",
       "regime_break": false
     },
     "reason": "no_regime_break"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_utc": "2026-12-01 10:05 UTC",
+  "generated_utc": "2026-12-02 16:57 UTC",
   "params": {
    "ext_threshold_pct": 30.0,
    "rally_lookback_days": 126,
@@ -18,12 +18,12 @@
   ]
  },
  "current": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "symbol": "SMH",
-  "close": 449.22,
-  "ma200": 525.99,
-  "ext_pct": -14.6,
-  "trail_6m_pct": -26.1,
+  "close": 456.23,
+  "ma200": 526.53,
+  "ext_pct": -13.4,
+  "trail_6m_pct": -28.5,
   "trigger_active": false,
   "regime_tag": "rising",
   "nearest_analogs": [
@@ -1224,7 +1224,8 @@
     76.07,
     82.2,
     68.12,
-    76.46
+    76.46,
+    78.1
    ]
   }
  ]

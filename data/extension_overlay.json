@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_utc": "2026-12-10 09:53 UTC",
+  "generated_utc": "2026-12-11 11:03 UTC",
   "params": {
    "ext_threshold_pct": 30.0,
    "rally_lookback_days": 126,
@@ -18,12 +18,12 @@
   ]
  },
  "current": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "symbol": "SMH",
-  "close": 435.76,
-  "ma200": 527.14,
-  "ext_pct": -17.3,
-  "trail_6m_pct": -23.7,
+  "close": 413.49,
+  "ma200": 527.08,
+  "ext_pct": -21.6,
+  "trail_6m_pct": -32.2,
   "trigger_active": false,
   "regime_tag": "rising",
   "nearest_analogs": [
@@ -44,12 +44,12 @@
     "max_dd_pct": -12.47
    },
    {
-    "date": "2021-03-01",
-    "symbol": "SOX",
+    "date": "2023-06-13",
+    "symbol": "SMH",
     "regime": "rising",
-    "ext_pct": 31.6,
-    "fwd_126d_pct": 8.44,
-    "max_dd_pct": -12.82
+    "ext_pct": 34.0,
+    "fwd_126d_pct": 9.7,
+    "max_dd_pct": -10.32
    }
   ]
  },
@@ -1226,7 +1226,7 @@
     68.12,
     76.46,
     72.84,
-    74.76
+    71.25
    ]
   }
  ]

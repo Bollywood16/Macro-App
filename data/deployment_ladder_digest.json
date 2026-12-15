@@ -1,24 +1,22 @@
 {
   "ticker": "SPY",
-  "as_of": "2026-12-08",
-  "price": 721.14,
+  "as_of": "2026-12-15",
+  "price": 697.15,
   "halt": false,
   "halt_reasons": [],
-  "fills_blocked": true,
+  "fills_blocked": false,
   "guardrails": {
     "hy_oas": {
       "available": true,
-      "latest_pct": 3.55,
-      "21d_change_pct": 0.07,
+      "latest_pct": 3.8,
+      "21d_change_pct": 0.6,
       "level_threshold_pct": 8.0,
       "jump_threshold_pct": 1.5,
       "blowout": false
     },
     "blackout": {
-      "active": true,
-      "reasons": [
-        "fomc_date(SEP)"
-      ]
+      "active": false,
+      "reasons": []
     }
   },
   "rebaseline_alert": {
@@ -27,15 +25,20 @@
     "warning": "build_anchor_price/build_anchor_date not set in config -- cannot evaluate re-baseline"
   },
   "tranche1": {
-    "eligible": false,
+    "eligible": true,
     "weekly_deploy_pct": 0.25,
-    "last_fomc_date": "2026-12-08",
-    "reason": "fills_blocked"
+    "last_fomc_date": "2026-12-09",
+    "reason": "ok"
   },
   "tranche2": {
-    "trailing_high_20d": 759.81,
-    "drawdown_from_high_pct": -5.09,
-    "eligible_rungs": [],
+    "trailing_high_20d": 739.18,
+    "drawdown_from_high_pct": -5.69,
+    "eligible_rungs": [
+      {
+        "drawdown_pct": -0.05,
+        "deploy_pct": 0.1
+      }
+    ],
     "all_rungs": [
       {
         "drawdown_pct": -0.05,
@@ -54,7 +57,7 @@
         "deploy_pct": 0.25
       }
     ],
-    "reason": "fills_blocked"
+    "reason": "ok"
   },
   "tranche3": {
     "eligible": false,
@@ -65,7 +68,7 @@
       "spy_trend": "below",
       "regime_break": false
     },
-    "reason": "fills_blocked"
+    "reason": "no_regime_break"
   },
   "warnings": []
 }

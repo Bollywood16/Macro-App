@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_utc": "2026-12-22 02:49 UTC",
+  "generated_utc": "2026-12-23 01:36 UTC",
   "params": {
    "ext_threshold_pct": 30.0,
    "rally_lookback_days": 126,
@@ -1227,7 +1227,8 @@
     76.46,
     72.84,
     71.99,
-    82.03
+    82.03,
+    78.28
    ]
   }
  ]

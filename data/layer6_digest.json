@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-29 04:19 UTC",
+  "generated_utc": "2026-12-30 02:53 UTC",
   "source": "top setups from data/scanner_digest.json, opportunity_score-ranked",
-  "scanner_digest_generated_utc": "2026-12-29 04:15 UTC",
+  "scanner_digest_generated_utc": "2026-12-30 02:48 UTC",
   "interval": "15m",
   "top_n": 5,
   "scanned_tickers": [],
